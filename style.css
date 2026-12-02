@@ -105,8 +105,8 @@ header {
 	color: rgb(113, 27, 12);
 	margin-bottom: 20px;
 }
-.fillings-img {
-	max-width: 500px;
+.fillings img {
+	max-width: 600px;
 }
 .filling__list {
 	padding-left: 50px;
